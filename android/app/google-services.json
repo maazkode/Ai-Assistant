@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "566557198062",
+    "project_id": "ai-assistant-app-37d7c",
+    "storage_bucket": "ai-assistant-app-37d7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566557198062:android:1736de0a06d2ecf4d595ff",
+        "android_client_info": {
+          "package_name": "com.quantumlabs.ai.chatbot.assistant.helper.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "566557198062-8u9m40fqsvh26cdrcp95tlkh14qla8gj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.quantumlabs.ai.chatbot.assistant.helper.app",
+            "certificate_hash": "03d1793a21a85b29a1d21c3b2cc398f078776661"
+          }
+        },
+        {
+          "client_id": "566557198062-qbk9n0rkbb84sn9vib84f7h28qr9dlkm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.quantumlabs.ai.chatbot.assistant.helper.app",
+            "certificate_hash": "e6d355aa52a390be8fdaf5056d2867b65d7e3df5"
+          }
+        },
+        {
+          "client_id": "566557198062-utpbqmkvrg8qe8m9rtob4368edsns3hl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.quantumlabs.ai.chatbot.assistant.helper.app",
+            "certificate_hash": "0ad63d6987817e516ab1774b2da0b0c83fb23b45"
+          }
+        },
+        {
+          "client_id": "566557198062-2bfvj2cm60opu0klpt01qdptr1s3nm7i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1RuGlrv1ZKZwfN1Tu7HT2fzW-uKO5ka0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "566557198062-0go8jnldcg08rkdqih78k0j41g4q12ep.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

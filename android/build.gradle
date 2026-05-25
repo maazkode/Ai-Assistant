@@ -1,0 +1,38 @@
+buildscript {
+    ext {
+        buildToolsVersion = "36.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 36
+        targetSdkVersion = 36
+        ndkVersion = "26.1.10909125"
+        kotlinVersion = "2.1.20"
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        classpath 'com.google.firebase:firebase-crashlytics-gradle:2.9.9'
+        // classpath 'com.google.gms:google-services:4.4.4'
+        classpath 'com.google.gms:google-services:4.4.0'
+
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"
+
+// Gradle 9 removed the `jcenter()` repository helper, but some older RN libraries still call it.
+// Provide a compatibility shim so those scripts keep working.
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+
+    repositories.metaClass.jcenter = { ->
+        mavenCentral()
+    }
+}
